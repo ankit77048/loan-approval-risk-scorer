@@ -2,7 +2,7 @@
 
 An end-to-end machine learning classification project built with **Python, Pandas, Scikit-Learn, XGBoost, Plotly, and Streamlit** that predicts loan eligibility **with calibrated approval probability (Risk Score)** instead of a simple Yes/No label.
 
-> **Live Demo:** `[Paste your Streamlit Community Cloud URL here after deployment]`
+> **Live Demo:** `https://loan-approval-risk-scorer-jgcycduyxjg7pkykzutqgs.streamlit.app/`
 
 ---
 
